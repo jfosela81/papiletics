@@ -1,5 +1,23 @@
 [
   {
+    "fecha": "2026-12-07",
+    "kcal": 2790,
+    "proteina": 126,
+    "entreno": "Cinta en el hotel: 20 min a 5 km/h con 5% de inclinación, 15 min a 5 km/h con 7%, 5 min a 5 km/h con 10% y, tras el desayuno, 10 min a 5 km/h con 0% (~330 kcal netas teóricas, contadas ~280). Sin karate.",
+    "ejercicio_kcal": 280,
+    "tdee_base": 2150,
+    "notas": "Escenario pesimista, día de hotel y comida familiar. Desayuno a ojo (~900 kcal, ~50g): huevos revueltos 80g, pavo 40g, lomo embuchado 20g, melón, naranja y piña, yogur ~180g, miel 20g, pipas, avena 40g. Comida (~1890 kcal, ~76g): pan 40g, codillo asado 350g, patatas panaderas 150g con aceite pesimista, chorizo de León 30g, tarta de chocolate 150g. Sin batido por la noche. Superávit ~+360 kcal. Peso oficial: martes 8 en casa."
+  },
+  {
+    "fecha": "2026-12-06",
+    "kcal": 3600,
+    "proteina": 160,
+    "entreno": "Sin ejercicio (planificado).",
+    "ejercicio_kcal": 0,
+    "tdee_base": 2150,
+    "notas": "Escenario pesimista, domingo de comidas fuera. Desayuno: bowl con 100g de manzana (~300 kcal). Comida: 4 gyozas de rabo de toro, VIPS Club sin patatas (~850 kcal) y batido de oreo 250g (~450 kcal). Cena Domino's masa fina: 6 porciones de atún, pollo, cebolla y champiñones, 4 bordes rellenos de mozzarella, 1 porción de pepperoni y 1 porción de carbonara con borde relleno. Rango real ~3300-3650 kcal. Superávit ~+1450 kcal."
+  },
+  {
     "fecha": "2026-12-05",
     "kcal": 1845,
     "proteina": 86,
