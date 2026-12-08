@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-08",
+    "kcal": 2240,
+    "proteina": 87,
+    "entreno": "Sin ejercicio, sin GtG ni manguito (por confirmar).",
+    "ejercicio_kcal": 0,
+    "tdee_base": 2150,
+    "notas": "Escenario pesimista, comida con amigos. Desayuno: bowl con 95g de manzana (~295 kcal). Comida y merienda (~1945 kcal, ~58g): snacks variados ~100g (~400), 2 hamburguesas con 2 panes (~200), 2 pattys de 90g (~440), mayonesa 40g, ketchup 40g, pavo 40g y cebolla frita 10g, 4 palmeritas mini de chocolate 100g (~480). Sin cena. Superávit ~+90 kcal (mantenimiento). Pesaje en casa: 81.7 kg, cintura 94.5 cm, grasa 24.1%. Plan: compensar proteína miércoles, jueves y viernes."
+  },
+  {
     "fecha": "2026-12-07",
     "kcal": 2790,
     "proteina": 126,
