@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-09",
+    "kcal": 1585,
+    "proteina": 138,
+    "entreno": "Karate intensidad moderada. GtG 2×6. Sin manguito.",
+    "ejercicio_kcal": 110,
+    "tdee_base": 2150,
+    "notas": "IF sin desayuno hasta la comida. Comida (~505 kcal, ~37g): salmón cocinado 50g, arroz cocido 120g y 1/3 del sopuré (batch con 100g de garbanzos cocidos, 150g de pollo y acelgas). Batido de la tarde: 280g de leche desnatada + 33g de whey (~225 kcal, ~35g). Cena (~855 kcal, ~67g): 2/3 restantes del sopuré (~495 kcal) y pseudopizza (tortilla de trigo 36g, cherrys asados 80g, mozzarella 35g, atún 50g, rúcula 20g; ~360 kcal). Escenario pesimista. Déficit ~675 kcal. Semana 7-13 dic: lun +360, mar +640 de superávit, mié +675 de déficit (neto ~−325)."
+  },
+  {
     "fecha": "2026-12-08",
     "kcal": 2940,
     "proteina": 108,
