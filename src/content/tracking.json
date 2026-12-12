@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-11",
+    "kcal": 2255,
+    "proteina": 129,
+    "entreno": "Sin ejercicio informado (ni karate, ni GtG, ni manguito).",
+    "ejercicio_kcal": 0,
+    "tdee_base": 2150,
+    "notas": "IF sin desayuno hasta la comida. Escenario pesimista. Comida (~1225 kcal, ~77g): guiso de ternera con patatas (600g de ternera para guisar de ElPozo en crudo, 650g de patatas, 2 zanahorias, 2 ramas de apio, 1 cebolla, 500g de tomate triturado, 100ml de vino tinto y 16g de aceite; batch ~1940 kcal, ~141g de proteína; comida la mitad ≈ 4 platos, 2 comidos), 60g de pan y una naranja de 200g. Cena (~1030 kcal, ~52g): tortilla de trigo 60g, pan 90g, pollo kebab del Mercadona 100g, salsa de yogur 60g, salsa de tomate con albahaca del Mercadona 80g, mozzarella 80g, tomate y cebolla en rodajas y mandarina 80g. Sin batido. Superávit ~+105 kcal (mantenimiento). Semana 7-13 dic: lun +360, mar +640, mié −500, jue −240, vie +105 (neto ~+365 de superávit)."
+  },
+  {
     "fecha": "2026-12-10",
     "kcal": 2020,
     "proteina": 165,
