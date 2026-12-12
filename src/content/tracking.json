@@ -1,9 +1,18 @@
 [
   {
+    "fecha": "2026-12-12",
+    "kcal": 2840,
+    "proteina": 100,
+    "entreno": "Workout casero: dominadas 6-10-13-9-7-6 con 3 min de descanso entre series (13 = mejor serie registrada; ~51 reps). Sin manguito (probando otra cosa que parece funcionar).",
+    "ejercicio_kcal": 60,
+    "tdee_base": 2150,
+    "notas": "IF hasta la comida (cumpleaños). Escenario pesimista, comida de cumpleaños estimada (~2840 kcal, ~100g; rango real ~2300–2800): 4 huevos rellenos de atún con mayo (~650), 3 gildas de boquerón y anchoa (~170), patatas cocidas con salsa mozárabe 100g (~490), canapés variados con ~150g de pan y rellenos de surimi/atún/jamón con mayonesa y mostaza (~800), pechuga de pollo rellena de pavo y queso ~80g (~160) y tarta de la abuela del Mercadona 100–150g (~570). Terminó muy lleno, sin cena. Superávit ~+630 kcal. Domingo 13: cocido en casa, con plato de garbanzos y sopa controlados; entrante de masa de pizza 220g para 5. Semana 7-13 dic hasta hoy: neto ~+1000 de superávit pesimista."
+  },
+  {
     "fecha": "2026-12-11",
     "kcal": 2255,
     "proteina": 129,
-    "entreno": "GtG 3×6. Sin karate ni manguito.",
+    "entreno": "GtG 3×6. Fondos 6 sin rodillas, casi completos y limpios. Sin karate ni manguito.",
     "ejercicio_kcal": 0,
     "tdee_base": 2150,
     "notas": "IF sin desayuno hasta la comida. Escenario pesimista. Comida (~1225 kcal, ~77g): guiso de ternera con patatas (600g de ternera para guisar de ElPozo en crudo, 650g de patatas, 2 zanahorias, 2 ramas de apio, 1 cebolla, 500g de tomate triturado, 100ml de vino tinto y 16g de aceite; batch ~1940 kcal, ~141g de proteína; comida la mitad ≈ 4 platos, 2 comidos), 60g de pan y una naranja de 200g. Cena (~1030 kcal, ~52g): tortilla de trigo 60g, pan 90g, pollo kebab del Mercadona 100g, salsa de yogur 60g, salsa de tomate con albahaca del Mercadona 80g, mozzarella 80g, tomate y cebolla en rodajas y mandarina 80g. Sin batido. Superávit ~+105 kcal (mantenimiento). Semana 7-13 dic: lun +360, mar +640, mié −500, jue −240, vie +105 (neto ~+365 de superávit)."
