@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-13",
+    "kcal": 1905,
+    "proteina": 110,
+    "entreno": "Sin ejercicio informado (ni GtG ni manguito).",
+    "ejercicio_kcal": 0,
+    "tdee_base": 2150,
+    "notas": "IF hasta la comida. Escenario pesimista, comida festiva en casa. Entrante (~250 kcal, ~17g): 3/16 de masa de pizza casera de 205g con mozzarella, salmón ahumado ~40g y queso untable light. Cocido (~1115 kcal, ~55g): 3 platos de sopa con ~100g de fideos secos en total (~490 kcal), pan 30g, chorizo asturiano 30g, morcilla 30g, pollo 40g y garbanzos 150g. Postre (~310 kcal, ~5g): 2 cinnamon rolls (~40g) y 35g de panettone de chocolate (pesado). Cena: batido de 250g de leche desnatada + 30g de whey (~225 kcal, ~34g). Déficit ~245 kcal. Semana 7-13 dic: lun +360, mar +640, mié −500, jue −240, vie +105, sáb +630, dom −245 (neto ~+750 de superávit pesimista)."
+  },
+  {
     "fecha": "2026-12-12",
     "kcal": 2840,
     "proteina": 100,
