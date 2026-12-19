@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-19",
+    "kcal": 2210,
+    "proteina": 108,
+    "entreno": "Workout casero de tirón: dominadas pronas 14-11-8-8-7 (14 = mejor serie registrada; descansos de 3-4 min) y australianas pronas en mesa 8-8-8-8-7 (descansos de 2 min). Sin bici (se descartó), sin karate, sin manguito.",
+    "ejercicio_kcal": 70,
+    "tdee_base": 2150,
+    "notas": "Escenario pesimista, comida fuera (buffet planteado, acabó en VIPS). IF hasta la comida. Mañana: panettone con chispitas de chocolate del Mercadona 60g (~240 kcal, ~4g; valor típico por no tener etiqueta). Picoteo en casa (~430 kcal, ~36g): pan de proteínas 30g, atún 50g, salsa de tomate con albahaca 60g, quesos variados 50g y lomo 15g. Comida en VIPS (~1540 kcal, ~68g): Club sin patatas (~850), ketchup 8g, nachos 30g con salsa cheddar 50g, fingers de pollo 70g con barbacoa 20g, 2 croquetas 50g y 50ml de batido de oreo. Sin cena ni batido. Mantenimiento: balance ~0 kcal. Peso informal: 81.0 kg el viernes y 81.4 kg el sábado por la mañana (no registrado en metrics). Semana 14-20 dic: lun −525, mar −255, mié −325, jue −555, vie +45, sáb ~0 (neto ~−1615)."
+  },
+  {
     "fecha": "2026-12-18",
     "kcal": 2195,
     "proteina": 173,
