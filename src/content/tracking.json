@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-20",
+    "kcal": 1810,
+    "proteina": 104,
+    "entreno": "Paseo de 60 min con los niños por la Warner (Google Fit 300 kcal, contadas ~100 porque fue un paseo suave). Sin bici, sin karate, sin GtG, sin manguito.",
+    "ejercicio_kcal": 100,
+    "tdee_base": 2150,
+    "notas": "Cifras pesadas por él. Desayuno (~375 kcal, ~30g): panettone 50g (~400 kcal/100g, valor típico), 200g de leche y 27g de whey. Precomida (~585 kcal, ~19g): queso 30g, lomo 20g y 330g de salmorejo de bote (119 kcal/100g). Comida (~435 kcal, ~35g): 2 platos de sopuré (uno con 20g de fideos secos, otro con contramuslo 83g y huevo duro 55g) y naranja 130g. Cena (~415 kcal, ~20g): sopuré 900ml con 50g de fideos secos, lomo a la plancha 45g en crudo y roscón casero 27g. El sopuré es muy ligero: batch de ~3,5 litros con 3 zanahorias, 1 rama de apio, 1 cebolla, 150g de patata y 1 puerro (~290 kcal en total, ~8 kcal/100ml); ajustado en el registro. Sin batido. Déficit ~440 kcal. Semana 14-20 dic: lun −525, mar −255, mié −325, jue −555, vie +45, sáb ~0, dom −440 (neto ~−2055)."
+  },
+  {
     "fecha": "2026-12-19",
     "kcal": 2210,
     "proteina": 108,
