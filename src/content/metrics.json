@@ -1,5 +1,11 @@
 [
   {
+    "fecha": "2026-12-21",
+    "peso": 82.8,
+    "cintura": 95.0,
+    "notas": "Pesaje oficial en ayunas: 82.8 kg (+1.1 vs 81.7 del 8-dic; +0.2 vs 82.6 del 15-dic; +1.4–1.8 vs informales 81.0/81.4 del 18–19). Cintura 95.0 cm (+0.5 vs 94.5 del 8-dic; igual que el 25-nov). Báscula bioimpedancia modo normal: grasa 24.3% (vs 23.3% el 15-dic y 24.1% el 8-dic; solo tendencia): masa magra estimada ~62.6 kg. Semana 14–20 dic con déficit neto ~−2055 kcal (~0.27 kg de grasa teórica). El salto de peso encaja con retención (sodio del VIPS del sábado: nachos, cheddar, fingers, croquetas; hidratos del panettone, fideos y roscón) y contenido intestinal del sopuré de 900ml + fideos de la cena del domingo (aún no evacuado). Esperable volver a ~81.5–82.0 en 2–4 días con agua, menos sal y días de casa."
+  },
+  {
     "fecha": "2026-12-15",
     "peso": 82.6,
     "cintura": null,
