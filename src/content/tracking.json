@@ -1,5 +1,14 @@
 [
   {
+    "fecha": "2026-12-23",
+    "kcal": 1985,
+    "proteina": 176,
+    "entreno": "GtG 4×6 + 4×10 sentadillas tras cada serie de GtG. Sin karate (parada hasta el 11-ene). Sin bici, sin manguito.",
+    "ejercicio_kcal": 40,
+    "tdee_base": 2150,
+    "notas": "IF hasta las 12:00. Peso informal 82.1 kg (no en metrics; −0.7 vs 82.8 del 21-dic). Comida (~1100 kcal, ~91g): paté de atún 40g, queso 50g, salmón cocinado 150g, arroz cocido 70g, remolacha escurrida 180g (32 kcal/100g), mandarina 70g y bowl con 94g de manzana. Merienda pesimista (~400 kcal, ~26g): pan molde 50g + ~150g de relleno de pastel de atún (atún, pepinillo, cebolla, huevo duro, surimi, salmón ahumado, Ligeresa ~6 cucharadas en el batch a 178 kcal/100g y ketchup; relleno estimado ~180 kcal/100g). Cena (~485 kcal, ~59g): pan de proteínas 70g, pavo 45g, havarti light 25g y batido de 200ml de leche + 28g de whey. Déficit ~205 kcal. Semana 21-27 dic: lun +400, mar −260, mié −205 (neto ~−65)."
+  },
+  {
     "fecha": "2026-12-22",
     "kcal": 1890,
     "proteina": 163,
